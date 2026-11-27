@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>
+			String methods
+		</title>
+		<style>
+			
+		</style>
+	</head>
+	<body>
+		<h1 id="abc">
+			Apple banana kiwi
+		</h1>
+		<input type="input" id="input">
+		<button onclick ="vt()">
+			click
+		</button>
+		<button onclick="main()">
+			Slice
+		</button>
+		<button onclick="btn()">
+			Substring
+		</button>
+		<button onclick="mySubstr()">
+			Substr
+		</button>
+		<p id="demo">
+		
+		</p>
+	</body>
+	<script>
+		let text = document.getElementById('abc').innerText;
+		
+		let starting = "";
+		let ending = "";
+		
+		let step = 1 ;
+		
+		
+		function vt() {
+			let value = document.getElementById('input').value;
+			
+			
+			if (value === "") {
+			
+			}else if (step === 1) {
+			
+				starting = Number(value);
+				
+				step = 2 ;
+				
+				document.getElementById('input').value =  "";
+			
+			}else if (step === 2) {
+			
+				ending = Number(value);
+				
+				step = 3 ;
+				
+				document.getElementById('input').value =  "";
+			}
+		} 
+			
+			function main() {
+			
+				if(step !== 3) {
+				
+				}else {
+					let result = text.slice (starting , ending);
+					
+					document.getElementById("demo").innerText = result;
+				
+				}
+			}
+			
+			
+			function btn() {
+			
+				if(step !== 3) {
+				
+				}else {
+					let result = text.substring (starting , ending);
+					
+					document.getElementById("demo").innerText = result;
+				}
+			
+			}
+			
+			function mySubstr() {
+			
+				if(step !== 3) {
+				
+				}else {
+					let result = text.substr (starting , ending);
+					
+					document.getElementById("demo").innerText = result;
+				
+				}
+			
+			}
+		
+	</script>
+</html>
+
